@@ -1,0 +1,16 @@
+- [ ] Update QEverCloud library dependency to latest stable version (using: 4.0.0, latest available: 6.1.0).
+- [ ] Ensure text cursor doesn't go out-of-view when typing past the end of the viewport.
+- [ ] Updating a note then undoing all changes shouldn't be recognized as a change (showing "..updated 1 note(s)." on next sync).
+- [ ] Fix glitchy mouse moving when dragging note by NoteHeader.
+- [ ] Persist note scroll position and note order (z-index).
+- [ ] Allow user to select note colour.
+- [ ] Show sync icon on changed notes.
+- [ ] Fix inserted newlines below `en-media` element cannot be backspaced.
+- [ ] Click anywhere in empty note to insert text.
+- [ ] Right-click menu for note formatting
+- [ ] Static analysis
+- [ ] Show notes on all workspaces/virtual desktops.
+- [ ] Don't keep highlighted text when changing focus from NoteHeaderTextEdit to NoteWebview.
+- [ ] Reduce database writes (especially on moving note window).
+- [ ] Ensure it is impossible for the code to overflow.
+- [ ] Support for Windows/Mac OSX.
