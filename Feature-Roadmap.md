@@ -1,4 +1,4 @@
-- [ ] Update QEverCloud library dependency to latest stable version (using: 4.0.0, latest available: 6.1.0).
+- [ ] Update QEverCloud library dependency to latest stable version (using: 4.0.0, latest available: 6.1.0). Feasible to use `git subtree`?
 - [ ] Ensure text cursor doesn't go out-of-view when typing past the end of the viewport.
 - [ ] Updating a note then undoing all changes shouldn't be recognized as a change (showing "..updated 1 note(s)." on next sync).
 - [ ] Fix glitchy mouse moving when dragging note by NoteHeader.
