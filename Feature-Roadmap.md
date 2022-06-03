@@ -1,8 +1,8 @@
 - [ ] Update QEverCloud library dependency to latest stable version (using: 4.0.0, latest available: 6.1.0). Feasible to use `git subtree`?
+- [ ] Migrate to CMake and do two-stage compilation (starting with compiling QEverCloud).
+- [ ] Ctrl-S shortcut to force sync
+- [ ] Allow "Paste unformatted" (plaintext) functionality.
 - [ ] Do NoteSyncController actions on a new thread. Otherwise notes cannot be moved or edited while the sync is occurring.
-- [ ] Ensure text cursor doesn't go out-of-view when typing past the end of the viewport.
-- [ ] Updating a note then undoing all changes shouldn't be recognized as a change (showing "..updated 1 note(s)." on next sync).
-- [ ] Fix glitchy mouse moving when dragging note by NoteHeader.
 - [ ] Persist note scroll position and note order (z-index).
 - [ ] Allow user to select note colour.
 - [ ] Show sync icon on changed notes.
